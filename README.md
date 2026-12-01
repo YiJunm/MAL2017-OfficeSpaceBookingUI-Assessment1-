@@ -5,5 +5,5 @@ Android Studio project (Java and XML) built for the Employee interface in Assess
 ## Implemented Screens
 
 - **Login Screen**: Email and password sign-in page for employee access, adjusted for both portrait and landscape screen orientations.
-- **Available Rooms**: Shows open meeting rooms (5) and seminar rooms (2) with filter tabs for All, Meeting, and Seminar. Includes date and time pickers and checks for booking clashes before sending a request.
+- **Available Rooms**: Shows open 5 meeting rooms and 2 seminar rooms with filter tabs for All, Meeting, and Seminar. Includes date and time pickers and checks for booking clashes before sending a request.
 - **My Bookings**: Shows the employee's Pending and Approved room bookings with date, time, and status labels, and asks for confirmation before cancelling.
